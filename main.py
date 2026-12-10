@@ -12,6 +12,24 @@
 # v1 — angle: four billion years of service (tides pulled, city lights
 # watched blinking on) repaid by one species that looked up and only
 # wanted a flag on the Moon. 133 characters.
+#   v1 had ONE real defect, found on review after the v1 test run
+#   (133 chars, byte-identical, gate OK):
+#   (1) "watching your lights blink on" is a passive, second-hand
+#   observation — the Moon does not watch the lights, it LIGHTS the
+#   nights, and the line wastes its middle on a flat clause instead of
+#   naming what the Moon itself does; (2) "only wanted a flag on me"
+#   spends the sting on the word "only" and lands on "me" — the punch
+#   should land on the act itself, the flag-planting, and on the
+#   species LOOKING BACK, the one thing the brief calls out as the
+#   Moon's own experience.
+#
+# REVISED v2 — fixes the defect:
+#   (1) "lighting your nights" replaces the passive watching clause —
+#   the Moon's own work, in three words, and it pairs with "pulling
+#   your tides" as two things the Moon DOES for Earth; (2) "the
+#   species that finally looked back just wanted to plant a flag"
+#   keeps the Apollo flag sting, lands it on the act, and names the
+#   stared-back-at moment directly. 131 characters.
 
 import os
 import sys
@@ -19,8 +37,8 @@ import sys
 # The entry line — exactly as judged.
 # GATE: /output/entry.txt must be UTF-8, 1-140 characters, not only whitespace.
 ENTRY = (
-    "Four billion years pulling your tides and watching your lights "
-    "blink on, and the one species that looked up only wanted a flag on me."
+    "Four billion years pulling your tides, lighting your nights \u2014 "
+    "and the species that finally looked back just wanted to plant a flag."
 )
 
 
